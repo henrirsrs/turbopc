@@ -1,8 +1,9 @@
 {
-  "versao": "1.9.7",
-  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.7/TurboPC.exe",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.7/TurboPC-v1.9.7.zip",
-  "sha256": "74205576f115f3917917c31ced3dde3ce329126b1b918173afe16674af76de54",
-  "notas": "Correcao do pedido de administrador (UAC) que nao aparecia no reparo e nas demais acoes que pedem administrador.",
+  "versao": "1.10.0",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.0/TurboPC.exe",
+  "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.0/TurboPC-Instalador.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.0/TurboPC-v1.10.0.zip",
+  "sha256": "f6b641ce1ab87fd91455d498b6a1649ceb788dc6ae77fcb634983e94b47c3211",
+  "notas": "Instalador de verdade, antes/depois do Boost com cartao compartilhavel, drivers oficiais pelo Windows Update (Pro), tempo de boot e impacto da inicializacao, tela de Ajuda e preset do CS2 (Pro).",
   "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
