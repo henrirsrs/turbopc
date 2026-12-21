@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.5",
-  "url_executavel": "",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.5/TurboPC-v1.9.5.zip",
-  "sha256": "327d22e1738416a2504c23e8c666b763fa9876c80d0443ba34064a39337e8867",
   "notas": "Visual do site no app: fundo animado com particulas, glow e transicoes suaves.",
-  "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
+  "pagina_download": "https://github.com/henrirsrs/turbopc/releases",
+  "sha256": "3804addeb1d8946ba03ca4d022005604ddc7faee061d80624a02edf8d42b83b2",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.5/TurboPC.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.5/TurboPC-v1.9.5.zip",
+  "versao": "1.9.5"
 }
