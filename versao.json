@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.6",
-  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.6/TurboPC.exe",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.6/TurboPC-v1.9.6.zip",
-  "sha256": "27741aea8d3957b427df5a74bc335c69a42bda851698cf61ea0251c05161a2d2",
-  "notas": "Correcao da tela Meu PC: grafico de indice de GPU legivel, sem nomes sobrepostos, com sua placa e o alvo destacados.",
+  "versao": "1.9.7",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.7/TurboPC.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.7/TurboPC-v1.9.7.zip",
+  "sha256": "74205576f115f3917917c31ced3dde3ce329126b1b918173afe16674af76de54",
+  "notas": "Correcao do pedido de administrador (UAC) que nao aparecia no reparo e nas demais acoes que pedem administrador.",
   "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
