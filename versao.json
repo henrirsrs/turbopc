@@ -1,8 +1,8 @@
 {
-  "notas": "Visual do site no app: fundo animado com particulas, glow e transicoes suaves.",
-  "pagina_download": "https://github.com/henrirsrs/turbopc/releases",
-  "sha256": "3804addeb1d8946ba03ca4d022005604ddc7faee061d80624a02edf8d42b83b2",
-  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.5/TurboPC.exe",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.5/TurboPC-v1.9.5.zip",
-  "versao": "1.9.5"
+  "versao": "1.9.6",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.6/TurboPC.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.9.6/TurboPC-v1.9.6.zip",
+  "sha256": "27741aea8d3957b427df5a74bc335c69a42bda851698cf61ea0251c05161a2d2",
+  "notas": "Correcao da tela Meu PC: grafico de indice de GPU legivel, sem nomes sobrepostos, com sua placa e o alvo destacados.",
+  "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
