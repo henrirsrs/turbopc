@@ -1,9 +1,9 @@
 {
-  "versao": "1.10.1",
-  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.1/TurboPC.exe",
-  "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.1/TurboPC-Instalador.exe",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.10.1/TurboPC-v1.10.1.zip",
-  "sha256": "44cc0b995db32878225ab4771c8b18d783185097b3b9ad44c483eb24ea608aae",
-  "notas": "Nitidez de verdade em qualquer tela: DPI por monitor, janela proporcional (1366x768 a 4K, escala 100% a 200%), medidor de saude e graficos em alta resolucao, transicoes mais fluidas, correcao do benchmark que abria varias janelas, instancia unica e remocao do preset de jogo (CS2).",
+  "versao": "1.11.0",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.11.0/TurboPC.exe",
+  "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.11.0/TurboPC-Instalador.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.11.0/TurboPC-v1.11.0.zip",
+  "sha256": "ec1b5495933c6a266efc40253648e4c394c2f07727ec7117b92b4736fc7bca6e",
+  "notas": "Bandeja + iniciar com o Windows, sobras de desinstalacao item a item, saude detalhada (SMART/temperatura/bateria), privacidade reversivel, diagnostico de gargalo, teste de DNS com restauracao, sessao de FPS via RTSS, relatorio semanal, exportar/importar perfil e tela Opcoes. Sem preset de jogo e sem promessa de FPS.",
   "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
