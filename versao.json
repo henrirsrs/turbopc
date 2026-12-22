@@ -1,9 +1,9 @@
 {
-  "versao": "1.12.1",
-  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost.exe",
-  "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost-Instalador.exe",
-  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost-v1.12.1.zip",
-  "sha256": "53b10cf33a09b3aad4f81c4a010b858fde9b460ff9626a35a7bd02bac88aa092",
-  "notas": "Correcao na aba Programas: a lista e lida na hora do registro do Windows deste PC (64 e 32 bits) toda vez que a aba abre, com o nome do computador no topo, e entrada orfa de programa ja desinstalado nao aparece mais como instalado. Auditoria das outras abas: dados releem a maquina ao abrir e backup/historico copiado de outro PC nao e restaurado nem mostrado como deste.",
+  "versao": "1.12.2",
+  "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.2/NitroBoost.exe",
+  "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.2/NitroBoost-Instalador.exe",
+  "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.2/NitroBoost-v1.12.2.zip",
+  "sha256": "5629ee24f5474a9d7788d7e5992217f719c4ecaab06309885cccad12a30e0042",
+  "notas": "Novo Modo Leve, lugar unico das funcoes de deixar o Windows leve (Debloat, Privacidade e leveza de Otimizar consolidados, sem duplicar): perfis Leve gratis e Equilibrado/Maximo Pro, com backup e Desfazer tudo. Mais funcao no gratis: Configuracoes do PC, Memoria para ver e liberar e Benchmark 1 vez por dia. Nova aba Configuracoes do PC, estilo painel gamer: monitor e taxa de atualizacao, resolucao, escala, plano de energia, agendamento de GPU, otimizacoes para jogos em janela, Modo de Jogo, mouse e teclado, audio, rede e paineis oficiais NVIDIA/Windows, com estado real da maquina e backup em cada ajuste. Opcoes ganhou Desinstalar o NitroBoost, com confirmacao forte, desfazer tudo antes e manter ou apagar os dados do app.",
   "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
