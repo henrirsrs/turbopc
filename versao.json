@@ -3,7 +3,7 @@
   "url_executavel": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost.exe",
   "url_instalador": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost-Instalador.exe",
   "url_zip": "https://github.com/henrirsrs/turbopc/releases/download/v1.12.1/NitroBoost-v1.12.1.zip",
-  "sha256": "e52780f9416c6ac2f3cb636ae4128e53c0ac738bd71bd5c309d10a6579a0be30",
-  "notas": "Correcao na aba Programas: a lista agora e lida na hora do registro do Windows deste PC (64 e 32 bits) toda vez que a aba abre, com o nome do computador no topo. Programa sem tamanho informado aparece como 'tamanho nao informado' em vez de 0 B.",
+  "sha256": "53b10cf33a09b3aad4f81c4a010b858fde9b460ff9626a35a7bd02bac88aa092",
+  "notas": "Correcao na aba Programas: a lista e lida na hora do registro do Windows deste PC (64 e 32 bits) toda vez que a aba abre, com o nome do computador no topo, e entrada orfa de programa ja desinstalado nao aparece mais como instalado. Auditoria das outras abas: dados releem a maquina ao abrir e backup/historico copiado de outro PC nao e restaurado nem mostrado como deste.",
   "pagina_download": "https://github.com/henrirsrs/turbopc/releases"
 }
